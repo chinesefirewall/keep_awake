@@ -1,0 +1,6 @@
+# Runtime dependencies
+pystray
+pillow
+
+# Optional for packaging an executable (not required to run the app)
+# pyinstaller
